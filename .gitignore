@@ -1,0 +1,8 @@
+# Intermediate build artifacts (regenerated automatically by build_src/rebuild_all.ps1)
+build_src/out/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
