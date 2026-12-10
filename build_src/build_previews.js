@@ -87,7 +87,7 @@ function buildHtmlPlayground(manifest) {
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>✦ 白紫水晶龙娘 · 18 枚动态像素鼠标光标实测台</title>
+<title>✦ GPT 娘（白紫水晶龙娘）· 18 枚动态像素鼠标光标实测台</title>
 <style>
   :root { --bg: #110e24; --card: #1b1736; --border: #3d356e; --text: #f4f1ff; --sub: #b0a8db; --accent: #b698ff; }
   * { box-sizing: border-box; }
@@ -132,7 +132,7 @@ function buildHtmlPlayground(manifest) {
 <div class="wrap">
   <header>
     <div>
-      <h1>✦ 白紫水晶龙娘 · 18 枚动态像素鼠标光标实测台</h1>
+      <h1>✦ GPT 娘（白紫水晶龙娘）· 18 枚动态像素鼠标光标实测台</h1>
       <div class="subtitle">64×64 / 48×48 / 32×32 三档锐利像素 · 全套 18 枚 8 帧原生动画 · Windows 一键安装器 + 独立 .ani/.cur/.inf</div>
     </div>
     <div class="controls">
@@ -165,7 +165,7 @@ function buildHtmlPlayground(manifest) {
       </div>
     </aside>
   </div>
-  <div class="footer">白紫水晶龙娘动态像素光标 Windows 发布版 · 设计架构与实测台参考致谢原作 <a href="https://github.com/Byumo/Gemini-Pixel-Cursors" target="_blank" style="color:#b8e8ff;">Byumo/Gemini-Pixel-Cursors</a> · 仅限个人非商业使用。</div>
+  <div class="footer">GPT 娘（白紫水晶龙娘）动态像素光标 Windows 发布版 · 设计架构与实测台参考致谢原作 <a href="https://github.com/Byumo/Gemini-Pixel-Cursors" target="_blank" style="color:#b8e8ff;">Byumo/Gemini-Pixel-Cursors</a> · 仅限个人非商业使用。</div>
 </div>
 
 <script>

@@ -688,10 +688,10 @@ function makeInspectionSheet(allFrames, size, frameIdx = 0) {
 }
 
 function generateInf(size) {
-  const dirName = `DragonCrystal_Pixel_${size}`;
-  const schemeName = `白紫水晶龙娘 (${size}x${size} Pixel)`;
+  const dirName = `GPTChan_Pixel_${size}`;
+  const schemeName = `GPT 娘（白紫水晶龙娘） (${size}x${size} Pixel)`;
   const lines = [
-    `; 白紫水晶龙娘 (DragonCrystal) - ${size}x${size} Animated Pixel Cursor Set for Windows`,
+    `; GPT 娘（白紫水晶龙娘） (GPT-chan) - ${size}x${size} Animated Pixel Cursor Set for Windows`,
     '; Right-click -> Install (安装)',
     '[Version]',
     'signature="$CHICAGO$"',

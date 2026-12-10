@@ -3,7 +3,7 @@ $buildSrc = $PSScriptRoot
 $releaseRoot = Split-Path -Parent $buildSrc
 $outDir = Join-Path $buildSrc "out"
 $zipPath = Join-Path $outDir "cursors_bundle.zip"
-$exePath = Join-Path $releaseRoot "白紫水晶龙娘动态像素指针_一键安装器.exe"
+$exePath = Join-Path $releaseRoot "GPT娘动态像素指针_一键安装器.exe"
 $icoPath = Join-Path $outDir "app_icon.ico"
 $csPath = Join-Path $buildSrc "Installer.cs"
 

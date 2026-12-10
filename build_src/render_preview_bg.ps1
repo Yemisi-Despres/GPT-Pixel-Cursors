@@ -50,7 +50,7 @@ function Render-PreviewTemplate([string]$mode, [string]$outFile) {
 
   $titleBrush = New-Object System.Drawing.Drawing2D.LinearGradientBrush(
     (New-Object System.Drawing.Point(18, 14)),
-    (New-Object System.Drawing.Point(620, 14)),
+    (New-Object System.Drawing.Point(780, 14)),
     [System.Drawing.Color]::FromArgb(214, 240, 255),
     [System.Drawing.Color]::FromArgb(236, 184, 255))
   $subBrush = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::FromArgb(172, 166, 218))
@@ -58,9 +58,9 @@ function Render-PreviewTemplate([string]$mode, [string]$outFile) {
   $enBrush  = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::FromArgb(156, 150, 204))
 
   $titleText = if ($mode -eq "split") {
-    "✦ 白紫水晶龙娘 · 18 枚动态像素鼠标光标 · Windows 发布版"
+    "✦ GPT 娘（白紫水晶龙娘）· 18 枚动态像素鼠标光标 · Windows 发布版"
   } else {
-    "✦ 白紫水晶龙娘 · 18 枚动态像素鼠标光标 · 透明棋盘底预览"
+    "✦ GPT 娘（白紫水晶龙娘）· 18 枚动态像素鼠标光标 · 透明棋盘底预览"
   }
   $subText = "64×64 / 48×48 / 32×32 三档锐利像素 · 8 帧 140ms 丝滑循环 · 含原生一键安装器 (.exe) + 三档 .ani/.cur/.inf"
   $g.DrawString($titleText, $titleFont, $titleBrush, 18, 16)

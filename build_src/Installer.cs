@@ -11,9 +11,9 @@ using System.Text;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-[assembly: AssemblyTitle("白紫水晶龙娘 动态像素指针 一键安装器")]
-[assembly: AssemblyDescription("白紫水晶龙娘 18枚 8帧动态像素鼠标指针 Windows 一键安装工具")]
-[assembly: AssemblyProduct("白紫水晶龙娘动态像素指针")]
+[assembly: AssemblyTitle("GPT 娘（白紫水晶龙娘） 动态像素指针 一键安装器")]
+[assembly: AssemblyDescription("GPT 娘（白紫水晶龙娘） 18枚 8帧动态像素鼠标指针 Windows 一键安装工具")]
+[assembly: AssemblyProduct("GPT 娘（白紫水晶龙娘）动态像素指针")]
 [assembly: AssemblyVersion("1.0.0.0")]
 [assembly: AssemblyFileVersion("1.0.0.0")]
 
@@ -246,7 +246,7 @@ namespace DragonCrystalInstaller
             SuspendLayout();
             AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
-            Text = "白紫水晶龙娘 · 动态像素指针一键安装器";
+            Text = "GPT 娘（白紫水晶龙娘）· 动态像素指针一键安装器";
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
@@ -330,10 +330,10 @@ namespace DragonCrystalInstaller
 
             var lblTitle = new Label
             {
-                Text = "✦ 白紫水晶龙娘 · 动态像素指针",
-                Font = new Font("Microsoft YaHei UI", 13.5f, FontStyle.Bold),
+                Text = "✦ GPT 娘（白紫水晶龙娘）· 动态像素指针",
+                Font = new Font("Microsoft YaHei UI", 12f, FontStyle.Bold),
                 ForeColor = Color.FromArgb(232, 224, 255),
-                Location = new Point(116, 16),
+                Location = new Point(116, 17),
                 AutoSize = true,
             };
             var lblSub1 = new Label
@@ -577,7 +577,7 @@ namespace DragonCrystalInstaller
                     throw new InvalidOperationException("内置光标资源不完整（仅解出 " + extracted + " 枚）");
                 }
 
-                string schemeName = string.Format("白紫水晶龙娘 ({0} Pixel)", sizeTag);
+                string schemeName = string.Format("GPT 娘（白紫水晶龙娘） ({0} Pixel)", sizeTag);
                 using (var key = Registry.CurrentUser.CreateSubKey(@"Control Panel\Cursors"))
                 {
                     key.SetValue("", schemeName, RegistryValueKind.String);
@@ -605,7 +605,7 @@ namespace DragonCrystalInstaller
                 RefreshBackupButton();
                 SetStatus(string.Format("已成功安装并启用「{0}」，共 18 枚动态指针！", schemeName));
                 MessageBox.Show(
-                    string.Format("安装成功！\n\n已立即切换为「白紫水晶龙娘 {0} 动态像素指针」。\n原始指针已安全备份，随时可打开本工具切换尺寸或一键还原。", sizeTag),
+                    string.Format("安装成功！\n\n已立即切换为「GPT 娘（白紫水晶龙娘） {0} 动态像素指针」。\n原始指针已安全备份，随时可打开本工具切换尺寸或一键还原。", sizeTag),
                     "✦ 安装完成",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
